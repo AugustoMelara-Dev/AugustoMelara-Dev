@@ -3,8 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ingeniería_en_Informática-CEUTEC-1e293b?style=for-the-badge&labelColor=0f172a" alt="Ingeniería en Informática — CEUTEC" />
-  <img src="https://img.shields.io/badge/Tocoa-Honduras-1e293b?style=for-the-badge&labelColor=0f172a" alt="Tocoa, Honduras" />
   <a href="https://wa.me/50496321907"><img src="https://img.shields.io/badge/WhatsApp-9632_1907-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0f172a" alt="WhatsApp" /></a>
   <a href="https://vitocipher.vercel.app/"><img src="https://img.shields.io/badge/Blog-Leer-818cf8?style=for-the-badge&labelColor=0f172a" alt="Blog" /></a>
 </p>
@@ -13,11 +11,15 @@
 
 ## Sobre mí
 
-Desarrollador de software con enfoque en sistemas para negocios: puntos de venta, facturación, inventario y aplicaciones web. Estudio Ingeniería en Informática en CEUTEC y trabajo por proyecto con clientes en Honduras.
+Soy desarrollador de software y estudiante de Ingeniería en Informática en CEUTEC. Trabajo por proyecto con negocios de Honduras, sobre todo en sistemas de ventas, facturación, inventario y páginas web.
+
+Todavía tengo mucho por aprender, y cada proyecto me enseña algo nuevo.
 
 <br />
 
 ## Tecnologías
+
+Herramientas con las que he trabajado, unas más que otras:
 
 <table>
   <tr>
@@ -54,7 +56,7 @@ Desarrollador de software con enfoque en sistemas para negocios: puntos de venta
 
 ## Contacto
 
-¿Tienes un proyecto en mente? Escríbeme por [WhatsApp al +504 9632-1907](https://wa.me/50496321907).
+Si necesitas ayuda con un sistema o una página web, con gusto te escucho. Puedes escribirme por [WhatsApp al +504 9632-1907](https://wa.me/50496321907).
 
 <br />
 

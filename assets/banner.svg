@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
   <title id="t">Augusto Melara</title>
-  <desc id="d">Desarrollador de software. Ingeniería en Informática en CEUTEC. Tocoa, Honduras.</desc>
+  <desc id="d">Desarrollador de software. Estudiante de Ingeniería en Informática en CEUTEC. Tocoa, Honduras.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1020"/>
@@ -64,7 +64,7 @@
       <rect x="80" y="206" width="120" height="4" rx="2" fill="url(#accent)">
         <animate attributeName="width" values="40;180;40" dur="6s" repeatCount="indefinite"/>
       </rect>
-      <text x="80" y="252" font-size="20" fill="#cbd5e1">Ingeniería en Informática · CEUTEC</text>
+      <text x="80" y="252" font-size="20" fill="#cbd5e1">Estudiante de Ingeniería en Informática · CEUTEC</text>
       <text x="80" y="282" font-size="18" fill="#64748b">Tocoa, Colón, Honduras</text>
     </g>
   </g>
