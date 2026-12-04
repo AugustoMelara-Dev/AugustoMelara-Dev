@@ -11,7 +11,7 @@
 
 ## Sobre mí
 
-Soy desarrollador de software y estudiante de Ingeniería en Informática en CEUTEC. Trabajo por proyecto con negocios de Honduras, sobre todo en sistemas de ventas, facturación, inventario y páginas web.
+Soy desarrollador de software y estudiante de Ingeniería en Informática en CEUTEC.
 
 Todavía tengo mucho por aprender, y cada proyecto me enseña algo nuevo.
 
