@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Augusto Melara — Desarrollador de software" />
+  <img src="./assets/header.svg" width="100%" alt="Augusto Melara — Desarrollador de software" />
 </p>
 
 <p align="center">
