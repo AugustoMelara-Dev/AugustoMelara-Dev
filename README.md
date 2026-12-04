@@ -54,10 +54,4 @@ Herramientas con las que he trabajado, unas más que otras:
 
 <br />
 
-## Contacto
-
-Si necesitas ayuda con un sistema o una página web, con gusto te escucho. Puedes escribirme por [WhatsApp al +504 9632-1907](https://wa.me/50496321907).
-
-<br />
-
 <p align="center"><sub>Aprendiendo y construyendo, paso a paso.</sub></p>
