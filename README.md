@@ -5,6 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Ingeniería_en_Informática-CEUTEC-1e293b?style=for-the-badge&labelColor=0f172a" alt="Ingeniería en Informática — CEUTEC" />
   <img src="https://img.shields.io/badge/Tocoa-Honduras-1e293b?style=for-the-badge&labelColor=0f172a" alt="Tocoa, Honduras" />
+  <a href="https://wa.me/50496321907"><img src="https://img.shields.io/badge/WhatsApp-9632_1907-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0f172a" alt="WhatsApp" /></a>
   <a href="https://vitocipher.vercel.app/"><img src="https://img.shields.io/badge/Blog-Leer-818cf8?style=for-the-badge&labelColor=0f172a" alt="Blog" /></a>
 </p>
 
@@ -87,6 +88,22 @@ Varios de mis proyectos son privados porque son trabajos para clientes.
 </table>
 
 <sub>También trabajo con Visual Basic .NET y SQL Server.</sub>
+
+<br />
+
+## Actividad
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AugustoMelara-Dev/AugustoMelara-Dev/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AugustoMelara-Dev/AugustoMelara-Dev/output/snake-light.svg" />
+  <img alt="Animación de contribuciones" src="https://raw.githubusercontent.com/AugustoMelara-Dev/AugustoMelara-Dev/output/snake-light.svg" />
+</picture>
+
+<br />
+
+## Contacto
+
+¿Tienes un proyecto en mente? Escríbeme por [WhatsApp al +504 9632-1907](https://wa.me/50496321907).
 
 <br />
 
