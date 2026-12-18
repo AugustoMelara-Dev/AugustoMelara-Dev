@@ -53,10 +53,10 @@ soporte.
 
 | Servicio | Qué incluye | Desde |
 |---|---|---|
-| **Sitios web profesionales** | Diseño hecho para tu negocio, sin plantillas, rápido en el celular, con WhatsApp y mapa, y listo para Google | L 3,500 |
-| **Software a la medida** | Ventas, inventario, reservas o citas, con usuarios y permisos, reportes y copias de seguridad | L 8,000 |
-| **Inteligencia artificial aplicada** | Asistentes que contestan por WhatsApp, lectura de facturas y resúmenes que se escriben solos | L 6,000 |
-| **Automatización e integraciones** | Reportes que llegan solos, avisos automáticos y conectar Excel o Google Sheets con tus sistemas | L 3,000 |
+| **Sitios web profesionales** | Diseño hecho para tu negocio, sin plantillas, rápido en el celular, con WhatsApp y mapa, y listo para Google | L&nbsp;3,500 |
+| **Software a la medida** | Ventas, inventario, reservas o citas, con usuarios y permisos, reportes y copias de seguridad | L&nbsp;8,000 |
+| **Inteligencia artificial aplicada** | Asistentes que contestan por WhatsApp, lectura de facturas y resúmenes que se escriben solos | L&nbsp;6,000 |
+| **Automatización e integraciones** | Reportes que llegan solos, avisos automáticos y conectar Excel o Google Sheets con tus sistemas | L&nbsp;3,000 |
 
 Son puntos de partida: según lo que necesites puede costar menos o más. En la reunión vemos tu caso y te doy el precio
 cerrado por escrito. Detalle en [augustomelara.dev/precios](https://augustomelara.dev/precios/).
